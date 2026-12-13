@@ -1,5 +1,6 @@
-## 1. 正交系
+## 一、正交系
 
+### 1. 线性空间
 用 $\mathbb{C}^S$ 表示从非空集合 $S$ 到 $\mathbb{C}$ 的全部映射组成的集合，即定义在 $S$ 上全体复值函数组成的集合。
 对任意 $x\in S$ ， $f,g\in \mathbb{C}^S$ 以及 $\lambda \in \mathbb{C}$ ，令
 $$
@@ -11,14 +12,17 @@ $$
 当 $\mathbb{C}^S$ 是有限维时，有标准正交基；
 当 $\mathbb{C}^S$ 为无限维时，可以求其极大正交向量系。
 
+### 2. 内积空间
+
 考虑 $\mathbb{C}^{[0,l]}$ ，此时通过定义内积 
 $$
 \langle f,g \rangle=\int_0^l f(x)\overline{g(x)} \;dx
 $$
 使得 $\mathbb{C}^{[0,l]}$ 成为一个内积空间。
 
-记 $e(t)=e^{2\pi i t}$ ，因为
+### 3. 正交系1
 
+记 $e(t)=e^{2\pi i t}$ ，因为
 $$
 \begin{aligned}
 \langle e\left(\frac{nx}{l}\right),e\left(\frac{mx}{l}\right) \rangle
@@ -31,8 +35,42 @@ l,m=n\\
 \end{cases}
 \end{aligned}
 $$
-所以 $\left\{e\left(\dfrac{nx}{l}\right):n\in \mathbb{Z}\right\}$ 是内积空间 $\mathbb{C}^{[0,l]}$ 的一个正交系
+所以 $\left\{e\left(\dfrac{nx}{l}\right):n\in \mathbb{Z}\right\}$ 是内积空间 $\mathbb{C}^{[0,l]}$ 的一个正交系。
 
+### 4. 正交系2
+
+因为
+$$
+\begin{aligned}
+\langle \cos\frac{2\pi nx}{l} ,\cos\frac{2\pi mx}{l} \rangle
+&=\int_0^l \cos\frac{2\pi nx}{l} \cos\frac{2\pi mx}{l}  \;dx\\
+&=
+\begin{cases}
+\frac{l}{2},m=n\ge 1\\
+0,m \neq n\\
+\end{cases}
+\end{aligned}
+$$
+$$
+\begin{aligned}
+\langle \sin\frac{2\pi nx}{l} ,\sin\frac{2\pi mx}{l} \rangle
+&=\int_0^l \sin\frac{2\pi nx}{l} \sin\frac{2\pi mx}{l}  \;dx\\
+&=
+\begin{cases}
+\frac{l}{2},m=n\ge 1\\
+0,m \neq n\\
+\end{cases}
+\end{aligned}
+$$
+$$
+\langle \cos\frac{2\pi nx}{l} ,\sin\frac{2\pi mx}{l} \rangle
+=\int_0^l \cos\frac{2\pi nx}{l} \sin\frac{2\pi mx}{l}  \;dx 
+=0
+$$
+所以 $\{1\}\cup \left\{\cos\dfrac{2\pi nx}{l},\sin\dfrac{2\pi nx}{l}:n\in \mathbb{Z}_{\ge 1}\right\}$ 也是内积空间 $\mathbb{C}^{[0,l]}$ 的一个正交系。
+
+
+## 二、三角级数
 
 
 
