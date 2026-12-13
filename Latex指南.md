@@ -219,6 +219,7 @@
 | $\mathbb{R}$             | **黑板粗体**（双线体），通常表示数集         | `\mathbb{R}`          | `$\mathbb{R}$`             |
 | $\mathcal{L}$            | **花体/手写体**（书法体）              | `\mathcal{L}`         | `$\mathcal{L}$`            |
 | $\mathfrak{g}$           | **哥特体**（Fraktur 字体）          | `\mathfrak{g}`        | `$\mathfrak{g}$`           |
+| $\mathscr{B}$            | 花体2                          | `\mathscr{B}`         | `$\mathscr{B}$`            |
 
 ---
 
