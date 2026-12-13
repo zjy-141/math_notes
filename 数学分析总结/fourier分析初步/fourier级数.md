@@ -14,72 +14,72 @@ $$
 
 ### 2. 内积空间
 
-考虑 $\mathbb{C}^{[0,l]}$ ，此时通过定义内积 
+考虑 $\mathbb{C}^{[0,\ell]}$ ，此时通过定义内积 
 $$
-\langle f,g \rangle=\int_0^l f(x)\overline{g(x)} \;dx
+\langle f,g \rangle=\int_0^\ell f(x)\overline{g(x)} \;dx
 $$
-使得 $\mathbb{C}^{[0,l]}$ 成为一个内积空间。
+使得 $\mathbb{C}^{[0,\ell]}$ 成为一个内积空间。
 
 ### 3. 正交系1
 
 记 $e(t)=e^{2\pi i t}$ ，因为
 $$
 \begin{aligned}
-\langle e\left(\frac{nx}{l}\right),e\left(\frac{mx}{l}\right) \rangle
-&=\int_0^l e\left(\frac{nx}{l}\right)\overline{e\left(\frac{mx}{l}\right)} \;dx\\
-&=\int_0^l e\left(\frac{nx}{l}\right){e\left(-\frac{mx}{l}\right)} \;dx \\
+\langle e\left(\frac{nx}{\ell}\right),e\left(\frac{mx}{\ell}\right) \rangle
+&=\int_0^\ell e\left(\frac{nx}{\ell}\right)\overline{e\left(\frac{mx}{\ell}\right)} \;dx\\
+&=\int_0^\ell e\left(\frac{nx}{\ell}\right){e\left(-\frac{mx}{\ell}\right)} \;dx \\
 &=
 \begin{cases}
-l,m=n\\
+\ell,m=n\\
 0,m \neq n\\
 \end{cases}
 \end{aligned}
 $$
-所以 $\left\{e\left(\dfrac{nx}{l}\right):n\in \mathbb{Z}\right\}$ 是内积空间 $\mathbb{C}^{[0,l]}$ 的一个正交系。
+所以 $\left\{e\left(\dfrac{nx}{\ell}\right):n\in \mathbb{Z}\right\}$ 是内积空间 $\mathbb{C}^{[0,\ell]}$ 的一个正交系。
 
 ### 4. 正交系2
 
 因为
 $$
 \begin{aligned}
-\langle \cos\frac{2\pi nx}{l} ,\cos\frac{2\pi mx}{l} \rangle
-&=\int_0^l \cos\frac{2\pi nx}{l} \cos\frac{2\pi mx}{l}  \;dx\\
+\langle \cos\frac{2\pi nx}{\ell} ,\cos\frac{2\pi mx}{\ell} \rangle
+&=\int_0^\ell \cos\frac{2\pi nx}{\ell} \cos\frac{2\pi mx}{\ell}  \;dx\\
 &=
 \begin{cases}
-\frac{l}{2},m=n\ge 1\\
+\frac{\ell}{2},m=n\ge 1\\
 0,m \neq n\\
 \end{cases}
 \end{aligned}
 $$
 $$
 \begin{aligned}
-\langle \sin\frac{2\pi nx}{l} ,\sin\frac{2\pi mx}{l} \rangle
-&=\int_0^l \sin\frac{2\pi nx}{l} \sin\frac{2\pi mx}{l}  \;dx\\
+\langle \sin\frac{2\pi nx}{\ell} ,\sin\frac{2\pi mx}{\ell} \rangle
+&=\int_0^\ell \sin\frac{2\pi nx}{\ell} \sin\frac{2\pi mx}{\ell}  \;dx\\
 &=
 \begin{cases}
-\frac{l}{2},m=n\ge 1\\
+\frac{\ell}{2},m=n\ge 1\\
 0,m \neq n\\
 \end{cases}
 \end{aligned}
 $$
 $$
-\langle \cos\frac{2\pi nx}{l} ,\sin\frac{2\pi mx}{l} \rangle
-=\int_0^l \cos\frac{2\pi nx}{l} \sin\frac{2\pi mx}{l}  \;dx 
+\langle \cos\frac{2\pi nx}{\ell} ,\sin\frac{2\pi mx}{\ell} \rangle
+=\int_0^\ell \cos\frac{2\pi nx}{\ell} \sin\frac{2\pi mx}{\ell}  \;dx 
 =0
 $$
-所以 $\{1\}\cup \left\{\cos\dfrac{2\pi nx}{l},\sin\dfrac{2\pi nx}{l}:n\in \mathbb{Z}_{\ge 1}\right\}$ 也是内积空间 $\mathbb{C}^{[0,l]}$ 的一个正交系。
+所以 $\{1\}\cup \left\{\cos\dfrac{2\pi nx}{\ell},\sin\dfrac{2\pi nx}{\ell}:n\in \mathbb{Z}_{\ge 1}\right\}$ 也是内积空间 $\mathbb{C}^{[0,\ell]}$ 的一个正交系。
 
 
 ## 二、三角级数
 
-设 $l$ 是一个给定的正常数，我们将形如
+设 $\ell$ 是一个给定的正常数，我们将形如
 $$
-\frac{a_0}{2}+\sum_{n=1}^\infty\left(  a_n\cos\frac{2\pi nx}{l}
-+b_n\sin\frac{2\pi nx}{l} \right)
+\frac{a_0}{2}+\sum_{n=1}^\infty\left(  a_n\cos\frac{2\pi nx}{\ell}
++b_n\sin\frac{2\pi nx}{\ell} \right)
 $$
 或 
 $$
-\sum_{n\in \mathbb{Z}}c_n e\left(\frac{nx}{l}\right)
+\sum_{n\in \mathbb{Z}}c_n e\left(\frac{nx}{\ell}\right)
 $$
 的关于变量 $x$ 的函数项级数为三角级数，称这两个级数的部分和为三角多项式。
 
@@ -90,31 +90,31 @@ $$
 
 
 
-若 $f(x)$ 定义在 $\mathbb{R}$ 上的周期为 $l$ 的函数，且 $f\in \mathscr{R}[a,b]$，令
+若 $f(x)$ 定义在 $\mathbb{R}$ 上的周期为 $\ell$ 的函数，且 $f\in \mathscr{R}[a,b]$，令
 $$
-a_n=\frac{2}{l}\int_0^l f(x)\cos\frac{2\pi nx}{l}\,dx,\qquad n\ge 0\\
-b_n=\frac{2}{l}\int_0^l f(x)\sin\frac{2\pi nx}{l}\,dx,\qquad n\ge 1\\
-c_n=\frac{1}{l}\int_0^l f(x)e\left(-\frac{nx}{l}\right)\,dx,\qquad n\in \mathbb{Z}
+a_n=\frac{2}{\ell}\int_0^\ell f(x)\cos\frac{2\pi nx}{\ell}\,dx,\qquad n\ge 0\\
+b_n=\frac{2}{\ell}\int_0^\ell f(x)\sin\frac{2\pi nx}{\ell}\,dx,\qquad n\ge 1\\
+c_n=\frac{1}{\ell}\int_0^\ell f(x)e\left(-\frac{nx}{\ell}\right)\,dx,\qquad n\in \mathbb{Z}
 $$
 则把级数
 $$
-\frac{a_0}{2}+\sum_{n=1}^{\infty}\left(a_n\cos\frac{2\pi nx}{l}
-+b_n\sin\frac{2\pi nx}{l}\right)
+\frac{a_0}{2}+\sum_{n=1}^{\infty}\left(a_n\cos\frac{2\pi nx}{\ell}
++b_n\sin\frac{2\pi nx}{\ell}\right)
 $$
 以及
 $$
-\sum_{n\in \mathbb{Z}}c_n e\left(\frac{nx}{l}\right)
+\sum_{n\in \mathbb{Z}}c_n e\left(\frac{nx}{\ell}\right)
 $$
 称作是 $f(x)$ 的 Fourier 级数或 Fourier 展式。 
 
 记作
 $$
-f(x)\sim\frac{a_0}{2}+\sum_{n=1}^{\infty}\left(a_n\cos\frac{2\pi nx}{l}
-+b_n\sin\frac{2\pi nx}{l}\right)
+f(x)\sim\frac{a_0}{2}+\sum_{n=1}^{\infty}\left(a_n\cos\frac{2\pi nx}{\ell}
++b_n\sin\frac{2\pi nx}{\ell}\right)
 $$
 以及
 $$
-f(x)\sim\sum_{n\in \mathbb{Z}}c_n e\left(\frac{nx}{l}\right)
+f(x)\sim\sum_{n\in \mathbb{Z}}c_n e\left(\frac{nx}{\ell}\right)
 $$
 称 $a_n,b_n,c_n$ 为 $f(x)$ 的 Fourier 系数，通常把 $c_n$ 也记作 $\hat{f}(n)$ 。
 
