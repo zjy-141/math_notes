@@ -6,10 +6,26 @@ $$
 (f+g)(x)=f(x)+g(x)\\
 (\lambda f)(x)=\lambda f(x)
 $$
-则在该运算下 $\mathbb{C}^S$  是 $\mathbb{C}$ 上的一个线性空间，从而 $\mathbb{C}^S$ 有一个基 $\mathcal{B}$ 。
+则在该运算下 $\mathbb{C}^S$  是 $\mathbb{C}$ 上的一个线性空间，从而 $\mathbb{C}^S$ 有一个基 $\mathscr{B}$ 。
+
+当 $\mathbb{C}^S$ 是有限维时，有标准正交基；
+当 $\mathbb{C}^S$ 为无限维时，可以求其极大正交向量系。
+
+考虑 $\mathbb{C}^{[0,l]}$ ，此时通过定义内积 
 $$
-\mathscr{B}
+\langle f,g \rangle=\int_0^l f(x)\overline{g(x)} \;dx
 $$
+使得 $\mathbb{C}^{[0,l]}$ 成为一个内积空间。
+
+
+
+
+
+
+
+
+
+
 若 $f(t)$ 是周期为 $T$ 的函数，且满足一定条件，可以写成
 
 $$
