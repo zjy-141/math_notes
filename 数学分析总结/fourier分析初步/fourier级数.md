@@ -72,126 +72,94 @@ $$
 
 ## 二、三角级数
 
-
-
-
-
-
-
-若 $f(t)$ 是周期为 $T$ 的函数，且满足一定条件，可以写成
-
+设 $l$ 是一个给定的正常数，我们将形如
 $$
-f(t)=\frac{a_0}{2}+\sum_{n=1}^{\infty}\left(a_n\cos\frac{2\pi nt}{T}
-+b_n\sin\frac{2\pi nt}{T}\right)
+\frac{a_0}{2}+\sum_{n=1}^\infty\left(  a_n\cos\frac{2\pi nx}{l}
++b_n\sin\frac{2\pi nx}{l} \right)
 $$
-
-其中系数由积分给出：
-
+或 
 $$
-a_n=\frac{2}{T}\int_0^T f(t)\cos\frac{2\pi nt}{T}\,dt,
-\quad
-b_n=\frac{2}{T}\int_0^T f(t)\sin\frac{2\pi nt}{T}\,dt
+\sum_{n\in \mathbb{Z}}c_n e\left(\frac{nx}{l}\right)
 $$
+的关于变量 $x$ 的函数项级数为三角级数，称这两个级数的部分和为三角多项式。
 
-直观理解：$a_n,b_n$ 表示第 $n$ 个频率成分有多强。
+## 三、Fourier 级数
 
-用复指数写更统一：
 
+把在区间 $[a, b]$ 上 Riemann 可积或在区间 $[a, b]$ 上有有限多个奇点但是积分 $\int_a^b |f(x)| \mathrm{d}x$ 是收敛的的全体函数组成的集合记作 $\mathscr{R}[a, b]$ 。
+
+
+
+若 $f(x)$ 定义在 $\mathbb{R}$ 上的周期为 $l$ 的函数，且 $f\in \mathscr{R}[a,b]$，令
 $$
-f(t)=\sum_{n=-\infty}^{\infty}c_n e^{i2\pi nt/T},
-\quad
-c_n=\frac1T\int_0^T f(t)e^{-i2\pi nt/T}\,dt
+a_n=\frac{2}{l}\int_0^l f(x)\cos\frac{2\pi nx}{l}\,dx,\qquad n\ge 0\\
+b_n=\frac{2}{l}\int_0^l f(x)\sin\frac{2\pi nx}{l}\,dx,\qquad n\ge 1\\
+c_n=\frac{1}{l}\int_0^l f(x)e\left(-\frac{nx}{l}\right)\,dx,\qquad n\in \mathbb{Z}
 $$
-
-复指数形式看起来抽象，但它把正弦和余弦统一起来，后续傅里叶变换也更自然。
-
-**例子：方波**  
-方波可以分解为奇次正弦波之和：
-
+则把级数
 $$
-\frac{4}{\pi}\left(\sin t+\frac{\sin 3t}{3}+\frac{\sin 5t}{5}+\cdots\right)
+\frac{a_0}{2}+\sum_{n=1}^{\infty}\left(a_n\cos\frac{2\pi nx}{l}
++b_n\sin\frac{2\pi nx}{l}\right)
 $$
-
-项数越多，越接近方波；但在跳变处会出现“吉布斯现象”的振荡。
-
-## 2. 傅里叶变换：非周期信号
-
-周期信号用离散频率叠加；非周期信号可看成周期趋于无穷，频率变成连续谱，于是有傅里叶变换。
-
-常用角频率形式：
-
+以及
 $$
-F(\omega)=\int_{-\infty}^{\infty}f(t)e^{-i\omega t}\,dt
+\sum_{n\in \mathbb{Z}}c_n e\left(\frac{nx}{l}\right)
 $$
+称作是 $f(x)$ 的 Fourier 级数或 Fourier 展式。 
 
-逆变换：
-
+记作
 $$
-f(t)=\frac{1}{2\pi}\int_{-\infty}^{\infty}F(\omega)e^{i\omega t}\,d\omega
+f(x)\sim\frac{a_0}{2}+\sum_{n=1}^{\infty}\left(a_n\cos\frac{2\pi nx}{l}
++b_n\sin\frac{2\pi nx}{l}\right)
 $$
-
-也有频率形式：
-
+以及
 $$
-\hat f(\xi)=\int_{-\infty}^{\infty}f(t)e^{-i2\pi \xi t}\,dt,
-\quad
-f(t)=\int_{-\infty}^{\infty}\hat f(\xi)e^{i2\pi \xi t}\,d\xi
+f(x)\sim\sum_{n\in \mathbb{Z}}c_n e\left(\frac{nx}{l}\right)
 $$
+称 $a_n,b_n,c_n$ 为 $f(x)$ 的 Fourier 系数，通常把 $c_n$ 也记作 $\hat{f}(n)$ 。
 
-$F(\omega)$ 或 $\hat f(\xi)$ 是**频谱**，一般复数：模表示该频率成分的幅度，辐角表示相位。
+## 四、延拓
 
-## 3. 几个重要性质
 
-- **线性**：$\mathcal F(af+bg)=a\mathcal F(f)+b\mathcal F(g)$。
-- **时移**：$f(t-t_0)$ 的频谱乘 $e^{-i\omega t_0}$，只改相位。
-- **频移**：乘 $e^{i\omega_0 t}$ 会把频谱平移。
-- **微分**：傅里叶变换把求导变成乘 $i\omega$，所以微分方程常变代数方程。
-- **卷积定理**：
-
+设 $f$ 是定义在 $(0,\ell)$ 上的函数，如果以 $2\ell$ 为周期的函数 $g$ 满足
 $$
-\mathcal F(f*g)=\mathcal F(f)\cdot\mathcal F(g)
+g(x) = 
+\begin{cases} 
+f(x), & \text{若 } x \in (0,\ell), \\ 
+f(-x), & \text{若 } x \in (-\ell,0), 
+\end{cases}
+$$
+则称 $g$ 为 $f$ 的 偶性延拓，此时 $g$ 是 $(-\ell,\ell) \setminus \{0\}$ 上的偶函数。
+若以 $2\ell$ 为周期的函数 $h$ 满足
+$$
+h(x) = 
+\begin{cases} 
+f(x), & \text{若 } x \in (0,\ell), \\ 
+-f(-x), & \text{若 } x \in (-\ell,0), 
+\end{cases}
+$$
+则称 $h$ 为 $f$ 的 奇性延拓，此时 $h$ 是 $(-\ell,\ell) \setminus \{0\}$ 上的奇函数。
+
+>为了方便起见，我们通常将由 $f$ 作偶性延拓或奇性延拓后所得的函数仍记作 $f$。
+
+
+设 $f$ 是定义在 $(0,\ell)$ 上的函数。如果对 $f$ 作偶性延拓，那么它的 Fourier 级数中 只含余弦项，此时我们称这一 Fourier 级数为 $f(x)$ 的余弦级数，记作
+$$
+ f(x) \sim \frac{a_0}{2} + \sum_{n=1}^{\infty} a_n \cos \frac{\pi n x}{\ell}, 
 $$
 
-时域卷积对应频域相乘。这是滤波、信号处理、概率论中极重要的工具。
-
-- **帕塞瓦尔定理**：能量在时域和频域守恒：
-
+其中
 $$
-\int |f(t)|^2dt=\frac1{2\pi}\int |F(\omega)|^2d\omega
+ a_n = \frac{1}{\ell} \int_{-\ell}^{\ell} f(x) \cos \frac{\pi n x}{\ell} \mathrm{d}x = \frac{2}{\ell} \int_{0}^{\ell} f(x) \cos \frac{\pi n x}{\ell} \mathrm{d}x
 $$
 
-## 4. 离散傅里叶变换与 FFT
-
-计算机处理的是离散采样。对长度 $N$ 的序列 $x_0,\dots,x_{N-1}$，定义 DFT：
-
+若对 $f$ 作奇性延拓，那么它的 Fourier 级数中只含正弦项，此时我们称这一 Fourier 级数为 $f(x)$ 的正弦级数，记作
 $$
-X_k=\sum_{n=0}^{N-1}x_n e^{-i2\pi kn/N},
-\quad k=0,\dots,N-1
+ f(x) \sim \sum_{n=1}^{\infty} b_n \sin \frac{\pi n x}{\ell}, 
 $$
 
-逆变换：
-
+其中
 $$
-x_n=\frac1N\sum_{k=0}^{N-1}X_k e^{i2\pi kn/N}
+b_n = \frac{1}{\ell} \int_{-\ell}^{\ell} f(x) \sin \frac{\pi n x}{\ell} \mathrm{d}x = \frac{2}{\ell} \int_{0}^{\ell} f(x) \sin \frac{\pi n x}{\ell} \mathrm{d}x
 $$
 
-直接算 DFT 约 $O(N^2)$，快速傅里叶变换 FFT 可做到 $O(N\log N)$，使音频、图像、通信、数值计算中的频域分析变得实用。
-
-## 5. 怎么直观理解
-
-- 时域：信号随时间怎么变。
-- 频域：信号由哪些频率组成，各占多少。
-- 傅里叶分析：提供一座“时域—频域”的桥。
-- 低通滤波：保留低频，去掉高频，使信号变平滑。
-- 高通滤波：保留高频，突出边缘或突变。
-- 音频均衡器：调整不同频段的强弱，本质就是频域处理。
-
-## 6. 初学路线建议
-
-1. 先掌握三角函数、复指数 $e^{i\theta}=\cos\theta+i\sin\theta$。
-2. 学周期函数的傅里叶级数，理解正交性和系数公式。
-3. 再学傅里叶变换，记清正变换和逆变换的符号与常数。
-4. 熟悉线性、时移、频移、卷积、帕塞瓦尔等性质。
-5. 最后看 DFT/FFT，并动手用 Python/MATLAB 做频谱图。
-
-一句话总结：**傅里叶级数处理周期信号，傅里叶变换处理一般信号，DFT/FFT 让计算机做频域分析；本质都是“用不同频率的波去表示函数”。**
