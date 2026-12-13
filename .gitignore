@@ -3,3 +3,11 @@
 *.pdf
 
 .obsidian
+
+__pycache__
+
+.build
+
+dist
+
+fixtures
