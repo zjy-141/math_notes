@@ -17,7 +17,21 @@ $$
 $$
 使得 $\mathbb{C}^{[0,l]}$ 成为一个内积空间。
 
+记 $e(t)=e^{2\pi i t}$ ，因为
 
+$$
+\begin{aligned}
+\langle e\left(\frac{nx}{l}\right),e\left(\frac{mx}{l}\right) \rangle
+&=\int_0^l e\left(\frac{nx}{l}\right)\overline{e\left(\frac{mx}{l}\right)} \;dx\\
+&=\int_0^l e\left(\frac{nx}{l}\right){e\left(-\frac{mx}{l}\right)} \;dx \\
+&=
+\begin{cases}
+l,m=n\\
+0,m \neq n\\
+\end{cases}
+\end{aligned}
+$$
+所以 $\left\{e\left(\dfrac{nx}{l}\right):n\in \mathbb{Z}\right\}$ 是内积空间 $\mathbb{C}^{[0,l]}$ 的一个正交系
 
 
 
