@@ -165,3 +165,6 @@ $$
 b_n = \frac{1}{\ell} \int_{-\ell}^{\ell} f(x) \sin \frac{\pi n x}{\ell} \mathrm{d}x = \frac{2}{\ell} \int_{0}^{\ell} f(x) \sin \frac{\pi n x}{\ell} \mathrm{d}x
 $$
 
+## 五、逐点收敛性
+
+### 1. Dini pan'b'fa
