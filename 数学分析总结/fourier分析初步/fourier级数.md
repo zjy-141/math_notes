@@ -201,10 +201,13 @@ Fourier 级数在 $x$ 处的收敛性仅与 $f$ 在 $x$ 附近的形态有关。
 
 ### 4. 收敛的判定1
 
-假设 $f$ 是以 $1$ 为周期的函数并且 $f\in \mathscr{R}[a,b],\alpha\in (0,1]$ ，如果 $f$ 在 $x$ 的附近满足 $\alpha$ 阶 Lipschitz 条件，那么 $f$ 的 Fourier 级数在 $x$ 处收敛于 $\dfrac{f(x+t)+f(x-t)}{t}$ 。
+假设 $f$ 是以 $1$ 为周期的函数并且 $f\in \mathscr{R}[a,b],\alpha\in (0,1]$ ，如果 $f$ 在 $x$ 的附近满足 $\alpha$ 阶 Lipschitz 条件，那么 $f$ 的 Fourier 级数在 $x$ 处收敛于 $\dfrac{f(x+0)+f(x-0)}{2}$ 。
 
 特别的，若 $f$ 满足以上条件且 $x$ 是 $f$ 的连续点，则 $f$ 的 Fourier 级数在 $x$ 处收敛于 $f(x)$ 。
 
-
 ### 5. 收敛的判定2
+
+假设 $f$ 是以 $1$ 为周期并且在 $[0,1]$ 上分段可微的函数 ，则 $f$ 的 Fourier 级数在 $x$ 处收敛于 $\dfrac{f(x+0)+f(x-0)}{2}$ 。
+
+特别的，若 $f$ 满足以上条件且 $x$ 是 $f$ 的连续点，则 $f$ 的 Fourier 级数在 $x$ 处收敛于 $f(x)$ 。
 
