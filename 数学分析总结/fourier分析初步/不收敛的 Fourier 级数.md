@@ -1,3 +1,63 @@
-# Cesàro 求和
+# 一、Cesàro 求和
+
+## 一、Cesàro 和
+
+设 $\sum_{n=1}^{\infty}u_n$ 是一个级数，用 $S_n$ 表示其第 $n$ 个部分和，即 $S_n=\sum_{k=1}^{n}u_k$ ， 再记
+$$
+\sigma_n = \frac{S_1 + S_2 + \cdots + S_n}{n}
+$$
+并称之为 $\sum_{n=1}^{\infty}u_n$ 的第 $n$ 个 Cesàro 和；
+如果 $\{\sigma_n\}$ 收敛于 $A$ ，则称 $\sum_{n=1}^{\infty}u_n$ 是 Cesàro 可和的，并称 $A$ 为它的 Cesàro 和。
+
+---
+
+## 二、Dirichlet 核
+
+### 1. 定义
+定义 
+$$
+D_N(t)=\sum_{k=-N}^{N}e(nt)
+$$
+为 Dirichlet 核，它是以 $1$ 为周期的偶函数，满足：、
+$D_N(0)=2N+1$ ，并且当 $t\in(0,1)$ 时，有
+$$
+D_N(t)=\frac{\sin(2N+1)\pi t}{\sin(\pi t)}
+$$
+### 2. Dirichlet 核与 Fourier 级数
+若 $f\in \mathscr{R}[0,1]$ ，其 Fourier 级数的部分和 $S_N(x)$ 可以写成
+$$
+S_N(x)
+=\sum_{k=-N}^{N}\hat{f}(n)e(nx)
+=\int_{x-1}^{x}f(x-t)D_N(t)\,dt
+$$
+### 3. Dirichlet 核的性质
+
+$$
+\int_0^{\frac{1}{2}} D_N(t)\,dt = \frac{1}{2}
+$$
+
+
+---
+
+## 三、Fejér 定理
+
+设 $f$ 是定义在 $\mathbb{R}$ 上的以 $1$ 为周期的函数，且 $f$ 在 $[0,1]$ 上 Riemann 可积，又设 $f$ 至多有第一类间断点，则 $f$ 的 Fourier 级数是 Cesàro 可和的，且其在 $x$ 处的 Cesàro 和为$$
+\dfrac{f(x+0)+f(x-0)}{2}
+$$ 特别的，若 $x$ 为 $f$ 的连续点，则 $f$ 的 Fourier 级数在 $x$ 处的 Cesàro 和为 $f(x)$ 。
+
+
+---
+## 四、三角多项式逼近定理
+
+$\sigma_N(f,x)$ 本身是一个三角多项式（次数不超过 $N$），而 Fejér 定理说它一致收敛到 $f$。因此：
+
+
+设 $f$ 是定义在有界闭区间 $[a,b]$ 上的连续函数，则 $f(x)$ 可用三角多项式一致逼近，即对任意的 $\varepsilon>0$ ，存在三角多项式 $P(x)$ 使得
+$$
+\max_{x\in[a,b]} |f(x)-P(x)| < \varepsilon
+$$
+
+---
+
 
 # 均值定理
