@@ -16,7 +16,7 @@ $$
 
 考虑 $\mathbb{C}^{[0,\ell]}$ ，此时通过定义内积 
 $$
-\langle f,g \rangle=\int_0^\ell f(x)\overline{g(x)} \;dx
+\langle f,g \rangle=\int_0^\ell f(x)\overline{g(x)} \,\mathrm{d}x
 $$
 使得 $\mathbb{C}^{[0,\ell]}$ 成为一个内积空间。
 
@@ -26,8 +26,8 @@ $$
 $$
 \begin{aligned}
 \langle e\left(\frac{nx}{\ell}\right),e\left(\frac{mx}{\ell}\right) \rangle
-&=\int_0^\ell e\left(\frac{nx}{\ell}\right)\overline{e\left(\frac{mx}{\ell}\right)} \;dx\\
-&=\int_0^\ell e\left(\frac{nx}{\ell}\right){e\left(-\frac{mx}{\ell}\right)} \;dx \\
+&=\int_0^\ell e\left(\frac{nx}{\ell}\right)\overline{e\left(\frac{mx}{\ell}\right)} \,\mathrm{d}x\\
+&=\int_0^\ell e\left(\frac{nx}{\ell}\right){e\left(-\frac{mx}{\ell}\right)} \,\mathrm{d}x \\
 &=
 \begin{cases}
 \ell,m=n\\
@@ -43,7 +43,7 @@ $$
 $$
 \begin{aligned}
 \langle \cos\frac{2\pi nx}{\ell} ,\cos\frac{2\pi mx}{\ell} \rangle
-&=\int_0^\ell \cos\frac{2\pi nx}{\ell} \cos\frac{2\pi mx}{\ell}  \;dx\\
+&=\int_0^\ell \cos\frac{2\pi nx}{\ell} \cos\frac{2\pi mx}{\ell}  \,\mathrm{d}x\\
 &=
 \begin{cases}
 \frac{\ell}{2},m=n\ge 1\\
@@ -54,7 +54,7 @@ $$
 $$
 \begin{aligned}
 \langle \sin\frac{2\pi nx}{\ell} ,\sin\frac{2\pi mx}{\ell} \rangle
-&=\int_0^\ell \sin\frac{2\pi nx}{\ell} \sin\frac{2\pi mx}{\ell}  \;dx\\
+&=\int_0^\ell \sin\frac{2\pi nx}{\ell} \sin\frac{2\pi mx}{\ell}  \,\mathrm{d}x\\
 &=
 \begin{cases}
 \frac{\ell}{2},m=n\ge 1\\
@@ -64,7 +64,7 @@ $$
 $$
 $$
 \langle \cos\frac{2\pi nx}{\ell} ,\sin\frac{2\pi mx}{\ell} \rangle
-=\int_0^\ell \cos\frac{2\pi nx}{\ell} \sin\frac{2\pi mx}{\ell}  \;dx 
+=\int_0^\ell \cos\frac{2\pi nx}{\ell} \sin\frac{2\pi mx}{\ell}  \,\mathrm{d}x 
 =0
 $$
 所以 $\{1\}\cup \left\{\cos\dfrac{2\pi nx}{\ell},\sin\dfrac{2\pi nx}{\ell}:n\in \mathbb{Z}_{\ge 1}\right\}$ 也是内积空间 $\mathbb{C}^{[0,\ell]}$ 的一个正交系。
@@ -86,15 +86,15 @@ $$
 ## 三、Fourier 级数
 
 
-把在区间 $[a, b]$ 上 Riemann 可积或在区间 $[a, b]$ 上有有限多个奇点但是积分 $\int_a^b |f(x)| \mathrm{d}x$ 是收敛的的全体函数组成的集合记作 $\mathscr{R}[a, b]$ 。
+把在区间 $[a, b]$ 上 Riemann 可积或在区间 $[a, b]$ 上有有限多个奇点但是积分 $\int_a^b |f(x)|\,\mathrm{d}x$ 是收敛的的全体函数组成的集合记作 $\mathscr{R}[a, b]$ 。
 
 
 
 若 $f(x)$ 定义在 $\mathbb{R}$ 上的周期为 $\ell$ 的函数，且 $f\in \mathscr{R}[a,b]$，令
 $$
-a_n=\frac{2}{\ell}\int_0^\ell f(x)\cos\frac{2\pi nx}{\ell}\,dx,\qquad n\ge 0\\
-b_n=\frac{2}{\ell}\int_0^\ell f(x)\sin\frac{2\pi nx}{\ell}\,dx,\qquad n\ge 1\\
-c_n=\frac{1}{\ell}\int_0^\ell f(x)e\left(-\frac{nx}{\ell}\right)\,dx,\qquad n\in \mathbb{Z}
+a_n=\frac{2}{\ell}\int_0^\ell f(x)\cos\frac{2\pi nx}{\ell}\,\mathrm{d}x,\qquad n\ge 0\\
+b_n=\frac{2}{\ell}\int_0^\ell f(x)\sin\frac{2\pi nx}{\ell}\,\mathrm{d}x,\qquad n\ge 1\\
+c_n=\frac{1}{\ell}\int_0^\ell f(x)e\left(-\frac{nx}{\ell}\right)\,\mathrm{d}x,\qquad n\in \mathbb{Z}
 $$
 则把级数
 $$
@@ -152,7 +152,7 @@ $$
 
 其中
 $$
- a_n = \frac{1}{\ell} \int_{-\ell}^{\ell} f(x) \cos \frac{\pi n x}{\ell} \mathrm{d}x = \frac{2}{\ell} \int_{0}^{\ell} f(x) \cos \frac{\pi n x}{\ell} \mathrm{d}x
+ a_n = \frac{1}{\ell} \int_{-\ell}^{\ell} f(x) \cos \frac{\pi n x}{\ell}\,\mathrm{d}x = \frac{2}{\ell} \int_{0}^{\ell} f(x) \cos \frac{\pi n x}{\ell}\,\mathrm{d}x
 $$
 
 若对 $f$ 作奇性延拓，那么它的 Fourier 级数中只含正弦项，此时我们称这一 Fourier 级数为 $f(x)$ 的正弦级数，记作
@@ -162,7 +162,7 @@ $$
 
 其中
 $$
-b_n = \frac{1}{\ell} \int_{-\ell}^{\ell} f(x) \sin \frac{\pi n x}{\ell} \mathrm{d}x = \frac{2}{\ell} \int_{0}^{\ell} f(x) \sin \frac{\pi n x}{\ell} \mathrm{d}x
+b_n = \frac{1}{\ell} \int_{-\ell}^{\ell} f(x) \sin \frac{\pi n x}{\ell}\,\mathrm{d}x = \frac{2}{\ell} \int_{0}^{\ell} f(x) \sin \frac{\pi n x}{\ell}\,\mathrm{d}x
 $$
 
 ## 五、逐点收敛性
@@ -171,7 +171,7 @@ $$
 
 设 $f\in \mathscr{R}[a,b]$，那么
 $$
-\lim_{\lambda \to \infty} \int_a^b f(x) e(\lambda x) \, dx = 0
+\lim_{\lambda \to \infty} \int_a^b f(x) e(\lambda x) \,\mathrm{d}x = 0
 $$
 特别的，
 $$
@@ -179,7 +179,7 @@ $$
 $$
 等价地，
 $$
-\lim_{\lambda \to \infty} \int_a^b f(x) \sin(\lambda x) \, dx = 0, \quad \lim_{\lambda \to \infty} \int_a^b f(x) \cos(\lambda x) \, dx = 0
+\lim_{\lambda \to \infty} \int_a^b f(x) \sin(\lambda x) \,\mathrm{d}x = 0, \quad \lim_{\lambda \to \infty} \int_a^b f(x) \cos(\lambda x) \,\mathrm{d}x = 0
 $$
 特别的，对 Fourier 级数，有：
 $$
@@ -191,7 +191,7 @@ $$
 
 假设 $f$ 是以 $1$ 为周期的函数并且 $f\in \mathscr{R}[a,b]$，那么对于给定的 $x$ ， $f$ 的 Fourier 级数在点 $x$ 处收敛于某个值 $s$ 的当且仅当存在 $\delta > 0$ 使得：
 $$
-\lim_{N \to \infty} \int_{0}^{\delta} \big(f(x + t) + f(x - t) - 2s \big)  \frac{\sin (2N+1)\pi t}{t} \, dt = 0
+\lim_{N \to \infty} \int_{0}^{\delta} \big(f(x + t) + f(x - t) - 2s \big)  \frac{\sin (2N+1)\pi t}{t} \,\mathrm{d}t = 0
 $$
 Fourier 级数在 $x$ 处的收敛性仅与 $f$ 在 $x$ 附近的形态有关。
 

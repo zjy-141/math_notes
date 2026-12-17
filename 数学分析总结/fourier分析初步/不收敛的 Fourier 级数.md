@@ -28,12 +28,12 @@ $$
 $$
 S_N(x)
 =\sum_{k=-N}^{N}\hat{f}(n)e(nx)
-=\int_{x-1}^{x}f(x-t)D_N(t)\,dt
+=\int_{x-1}^{x}f(x-t)D_N(t)\,\mathrm{d}t
 $$
 ### 3. Dirichlet 核的性质
 
 $$
-\int_0^{\frac{1}{2}} D_N(t)\,dt = \frac{1}{2}
+\int_0^{\frac{1}{2}} D_N(t)\,\mathrm{d}t = \frac{1}{2}
 $$
 
 
@@ -77,16 +77,16 @@ Fejér 定理中的 $\sigma_N(x)$ 是一个三角多项式。
 
 设 $f$ 以 $1$ 为周期且 $f\in\mathscr{R}^2[a, b]$ ，对任意的正整数 $N$ 及复数 $\alpha_n(-N\le n \le N)$  有：
 $$
-\int_0^1 \left| f(x)-\sum_{n=-N}^N \alpha_n e(nx) \right|^2 \, dx 
+\int_0^1 \left| f(x)-\sum_{n=-N}^N \alpha_n e(nx) \right|^2 \,\mathrm{d}x 
 \ge 
-\int_0^1 \left| f(x)-\sum_{n=-N}^N \hat{f}(n) e(nx) \right|^2 \, dx 
+\int_0^1 \left| f(x)-\sum_{n=-N}^N \hat{f}(n) e(nx) \right|^2 \,\mathrm{d}x 
 $$
 等号成立当且仅当对任意 $n$ 都有 $\alpha_n=\hat{f}(n)$ 。
 还有：
 $$
-\int_0^1 \left| f(x)-\sum_{n=-N}^N \hat{f}(n) e(nx) \right|^2 \, dx 
+\int_0^1 \left| f(x)-\sum_{n=-N}^N \hat{f}(n) e(nx) \right|^2 \,\mathrm{d}x 
 =
-\int_0^1  f(x)^2 \, dx -  \sum_{n=-N}^N |\hat{f}(n)|^2 
+\int_0^1  f(x)^2 \,\mathrm{d}x -  \sum_{n=-N}^N |\hat{f}(n)|^2 
 $$
 
 ---
@@ -95,7 +95,7 @@ $$
 
 设 $f$ 以 $1$ 为周期且 $f\in\mathscr{R}^2[a, b]$ ，则对任意的正整数 $N$ 有
 $$
-\sum_{n=-N}^N |\hat{f}(n)|^2 \le \int_0^1  f(x)^2 \, dx 
+\sum_{n=-N}^N |\hat{f}(n)|^2 \le \int_0^1  f(x)^2 \,\mathrm{d}x 
 $$
 ---
 
@@ -105,7 +105,7 @@ $$
 设 $f$ 以 $1$ 为周期且 $f\in\mathscr{R}^2[a, b]$ ，则有
 $$
 \lim_{N\to \infty}
-\int_0^1 \left| f(x)-\sum_{n=-N}^N \hat{f}(n) e(nx) \right|^2 \, dx 
+\int_0^1 \left| f(x)-\sum_{n=-N}^N \hat{f}(n) e(nx) \right|^2 \,\mathrm{d}x 
 = 0
 $$
 
