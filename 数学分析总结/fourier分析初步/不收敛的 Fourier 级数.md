@@ -76,10 +76,38 @@ Fejér 定理中的 $\sigma_N(x)$ 是一个三角多项式。
 ## 二、函数的最佳三角级数逼近
 
 设 $f$ 以 $1$ 为周期且 $f\in\mathscr{R}^2[a, b]$ ，对任意的正整数 $N$ 及复数 $\alpha_n(-N\le n \le N)$  有：
-
 $$
 \int_0^1 \left| f(x)-\sum_{n=-N}^N \alpha_n e(nx) \right|^2 \, dx 
 \ge 
 \int_0^1 \left| f(x)-\sum_{n=-N}^N \hat{f}(n) e(nx) \right|^2 \, dx 
 $$
 等号成立当且仅当对任意 $n$ 都有 $\alpha_n=\hat{f}(n)$ 。
+还有：
+$$
+\int_0^1 \left| f(x)-\sum_{n=-N}^N \hat{f}(n) e(nx) \right|^2 \, dx 
+=
+\int_0^1  f(x)^2 \, dx -  \sum_{n=-N}^N |\hat{f}(n)|^2 
+$$
+
+---
+
+## 三、Bessel 不等式
+
+设 $f$ 以 $1$ 为周期且 $f\in\mathscr{R}^2[a, b]$ ，则对任意的正整数 $N$ 有
+$$
+\sum_{n=-N}^N |\hat{f}(n)|^2 \le \int_0^1  f(x)^2 \, dx 
+$$
+---
+
+## 四、积分均值意义下 Fourier 级数的收敛性
+
+
+设 $f$ 以 $1$ 为周期且 $f\in\mathscr{R}^2[a, b]$ ，则有
+$$
+\lim_{N\to \infty}
+\int_0^1 \left| f(x)-\sum_{n=-N}^N \hat{f}(n) e(nx) \right|^2 \, dx 
+= 0
+$$
+
+
+---
