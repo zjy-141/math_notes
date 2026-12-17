@@ -1,4 +1,4 @@
-# 一、Cesàro 求和
+# 一、Fejér 定理
 
 ## 一、Cesàro 和
 
@@ -67,3 +67,19 @@ Fejér 定理中的 $\sigma_N(x)$ 是一个三角多项式。
 
 # 二、均值定理
 
+## 一、黎曼平方可积的函数空间
+
+把在区间 $[a, b]$ 上 Riemann 可积或在区间 $[a, b]$ 上有有限多个奇点但是积分 $\int_a^b f(x)^2 \,\mathrm{d}x$ 是收敛的的全体函数组成的集合记作 $\mathscr{R}^2[a, b]$ 。
+
+有  $\mathscr{R}^2[a, b] \subseteq \mathscr{R}[a, b]$ 。
+
+## 二、函数的最佳三角级数逼近
+
+设 $f$ 以 $1$ 为周期且 $f\in\mathscr{R}^2[a, b]$ ，对任意的正整数 $N$ 及复数 $\alpha_n(-N\le n \le N)$  有：
+
+$$
+\int_0^1 \left| f(x)-\sum_{n=-N}^N \alpha_n e(nx) \right|^2 \, dx 
+\ge 
+\int_0^1 \left| f(x)-\sum_{n=-N}^N \hat{f}(n) e(nx) \right|^2 \, dx 
+$$
+等号成立当且仅当对任意 $n$ 都有 $\alpha_n=\hat{f}(n)$ 。
