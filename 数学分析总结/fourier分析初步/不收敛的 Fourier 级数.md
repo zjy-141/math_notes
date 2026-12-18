@@ -9,6 +9,10 @@ $$
 并称之为 $\sum_{n=1}^{\infty}u_n$ 的第 $n$ 个 Cesàro 和；
 如果 $\{\sigma_n\}$ 收敛于 $A$ ，则称 $\sum_{n=1}^{\infty}u_n$ 是 Cesàro 可和的，并称 $A$ 为它的 Cesàro 和。
 
+
+若 $\sum_{n=1}^{\infty}u_n$ 收敛，则该级数是 Cesàro 可和的，且 Cesàro 和等于该级数的和。
+
+
 ---
 
 ## 二、Dirichlet 核
