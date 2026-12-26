@@ -79,7 +79,7 @@ Fejér 定理中的 $\sigma_N(x)$ 是一个三角多项式。
 
 ## 二、函数的最佳三角级数逼近
 
-设 $f$ 以 $1$ 为周期且 $f\in\mathscr{R}^2[a, b]$ ，对任意的正整数 $N$ 及复数 $\alpha_n(-N\le n \le N)$  有：
+设 $f$ 以 $1$ 为周期且 $f\in\mathscr{R}^2[0, 1]$ ，对任意的正整数 $N$ 及复数 $\alpha_n(-N\le n \le N)$  有：
 $$
 \int_0^1 \left| f(x)-\sum_{n=-N}^N \alpha_n e(nx) \right|^2 \,\mathrm{d}x 
 \ge 
@@ -97,7 +97,7 @@ $$
 
 ## 三、Bessel 不等式
 
-设 $f$ 以 $1$ 为周期且 $f\in\mathscr{R}^2[a, b]$ ，则对任意的正整数 $N$ 有
+设 $f$ 以 $1$ 为周期且 $f\in\mathscr{R}^2[0, 1]$ ，则对任意的正整数 $N$ 有
 $$
 \sum_{n=-N}^N |\hat{f}(n)|^2 \le \int_0^1  f(x)^2 \,\mathrm{d}x 
 $$
@@ -106,7 +106,7 @@ $$
 ## 四、积分均值意义下 Fourier 级数的收敛性
 
 
-设 $f$ 以 $1$ 为周期且 $f\in\mathscr{R}^2[a, b]$ ，则有
+设 $f$ 以 $1$ 为周期且 $f\in\mathscr{R}^2[0, 1]$ ，则有
 $$
 \lim_{N\to \infty}
 \int_0^1 \left| f(x)-\sum_{n=-N}^N \hat{f}(n) e(nx) \right|^2 \,\mathrm{d}x 
@@ -116,7 +116,7 @@ $$
 
 ## 五、 Parseval 恒等式
 
-设 $f$ 以 $1$ 为周期且 $f\in\mathscr{R}^2[a, b]$ ，则有
+设 $f$ 以 $1$ 为周期且 $f\in\mathscr{R}^2[0, 1]$ ，则有
 $$
 \sum_{n\in \mathbb{Z}} |\hat{f}(n)|^2 = \int_0^1  f(x)^2 \,\mathrm{d}x  
 $$
@@ -127,11 +127,28 @@ $$
 
 ## 六、广义 Parseval 恒等式
 
-设 $f,g$ 均以 $1$ 为周期且 $f,g\in\mathscr{R}^2[a, b]$ ，则有
+设 $f,g$ 均以 $1$ 为周期且 $f,g\in\mathscr{R}^2[0, 1]$ ，则有
 $$
 \sum_{n\in \mathbb{Z}} \hat{f}(n)\overline{\hat{g}(x)} = \int_0^1  f(x) g(x) \,\mathrm{d}x  
 $$
 
 
-
 ---
+
+## 三、 Fourier 级数的性质
+
+
+不论 Fourier 级数是否收敛，都有
+
+### 一、逐项积分
+
+设 $f$ 以 $1$ 为周期且在 $[0, 1]$ 上可积，且其 Fourier 级数为
+$$
+f(x)\sim\sum_{n\in \mathbb{Z}}\hat{f}(n) e(nx)
+$$
+则对任意的 $[a,b]\subseteq [0,1]$ 有
+$$
+\int_a^b f(x) \mathrm{d}x   =
+\sum_{n\in \mathbb{Z}}\hat{f}(n) \int_a^b e(nx) \mathrm{d}x 
+$$
+
