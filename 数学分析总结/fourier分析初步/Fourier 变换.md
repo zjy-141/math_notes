@@ -88,3 +88,4 @@ $(f * g) * h = f * (g * h)$;
 $$
 \widehat{(f * g)}(y) = \hat{f}(y)\hat{g}(y)
 $$
+
