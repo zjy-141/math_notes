@@ -135,12 +135,12 @@ $$
 
 ---
 
-## 三、 Fourier 级数的性质
+# 三、 Fourier 级数的性质
 
 
 不论 Fourier 级数是否收敛，都有
 
-### 一、逐项积分
+## 一、逐项积分
 
 设 $f$ 以 $1$ 为周期且在 $[0, 1]$ 上可积，且其 Fourier 级数为
 $$
@@ -152,3 +152,19 @@ $$
 \sum_{n\in \mathbb{Z}}\hat{f}(n) \int_a^b e(nx) \mathrm{d}x 
 $$
 
+## 二、逐项求导
+
+设 $f$ 以 $\ell$ 为周期且在 $[0, \ell]$ 上连续可微，且其 Fourier 级数为
+$$
+f(x)\sim\frac{a_0}{2}+\sum_{n=1}^{\infty}\left(a_n\cos\frac{2\pi nx}{\ell}
++b_n\sin\frac{2\pi nx}{\ell}\right)
+$$
+那么
+$$
+f'(x)\sim
+\sum_{n=1}^{\infty}\left(
+\frac{2\pi n b_n}{\ell}\cos\frac{2\pi nx}{\ell}
+-\frac{2\pi n a_n}{\ell}\sin\frac{2\pi nx}{\ell}
+\right)
+$$
+即 $f'(x)$ 的 Fourier 级数可通过对 $f(x)$ 的 Fourier 级数进行逐项求导得到。
