@@ -114,4 +114,24 @@ $$
 $$
 
 
+## 五、 Parseval 恒等式
+
+设 $f$ 以 $1$ 为周期且 $f\in\mathscr{R}^2[a, b]$ ，则有
+$$
+\sum_{n\in \mathbb{Z}} |\hat{f}(n)|^2 = \int_0^1  f(x)^2 \,\mathrm{d}x  
+$$
+若使用三角级数形式，则有
+$$\int_0^1  f(x)^2 \,\mathrm{d}x  =
+\frac{a_0^2}{4}+\frac{1}{2}\sum_{n=1}^{\infty}(a_n^2+b_n^2) 
+$$
+
+## 六、广义 Parseval 恒等式
+
+设 $f,g$ 均以 $1$ 为周期且 $f,g\in\mathscr{R}^2[a, b]$ ，则有
+$$
+\sum_{n\in \mathbb{Z}} \hat{f}(n)\overline{\hat{g}(x)} = \int_0^1  f(x) g(x) \,\mathrm{d}x  
+$$
+
+
+
 ---
