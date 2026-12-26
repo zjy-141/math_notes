@@ -66,3 +66,25 @@ $$
 (f*g)(x)=\int_{-\infty}^{+\infty} f(x-t)g(t) \, \mathrm{d}t
 $$
 称之为 $f$ 与 $g$ 的卷积。
+
+## 二、性质
+
+设 $f, g, h$ 均是定义在 $\mathbb{R}$ 上的连续函数，并且 $|f|, |g|, |h|, |f|^2, |g|^2$ 及 $|h|^2$ 均在 $\mathbb{R}$ 上可积，则
+
+### 1. 交换律
+
+$f * g = g * f$
+### 2. 分配律
+ 
+$(f + g) * h = f * h + g * h$
+
+### 3. 结合律
+
+$(f * g) * h = f * (g * h)$;
+
+### 4. Fourier 变换
+
+对任意的 $y \in \mathbb{R}$ 有
+$$
+\widehat{(f * g)}(y) = \hat{f}(y)\hat{g}(y)
+$$
