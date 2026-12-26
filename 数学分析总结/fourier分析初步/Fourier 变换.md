@@ -65,4 +65,4 @@ $$
 $$
 (f*g)(x)=\int_{-\infty}^{+\infty} f(x-t)g(t) \, \mathrm{d}t
 $$
-称之为 $f$ 与 $g$ 的卷积
+称之为 $f$ 与 $g$ 的卷积。
